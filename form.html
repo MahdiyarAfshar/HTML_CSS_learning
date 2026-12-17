@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+
+<body>
+    <main>
+        <h1>Practice Form</h1>
+
+        <form action="#" method="get">
+            <div>
+                <label for="first-name">First Name:</label>
+                <input type="text" id="first-name" name="first_name">
+            </div>
+
+            <div>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="10" cols="30">The cat was playing in the garden</textarea>
+            </div>
+
+            <div>
+                <label for="cars">Select Cars:</label><br>
+                <select id="cars" name="cars" multiple>
+                    <option value="select" selected disabled>Select cars</option>
+                    <option value="volvo">Volvo</option>
+                    <option value="benz">Benz</option>
+                    <option value="fiat">Fiat</option>
+                    <option value="audi">Audi</option>
+                </select>
+            </div>
+
+            <div>
+                <input type="checkbox" id="remember-me" name="remember_me">
+                <label for="remember-me">Remember Me</label>
+            </div>
+
+            <fieldset>
+                <legend>Favorite Language</legend>
+
+                <input type="radio" id="lang-html" name="fav_lang" value="HTML">
+                <label for="lang-html">HTML</label><br>
+
+                <input type="radio" id="lang-css" name="fav_lang" value="CSS">
+                <label for="lang-css">CSS</label><br>
+
+                <input type="radio" id="lang-js" name="fav_lang" value="JS">
+                <label for="lang-js">JS</label>
+            </fieldset>
+
+            <div>
+                <label for="fav-color">Select Your Favorite Color:</label>
+                <input type="color" id="fav-color" name="fav_color">
+            </div>
+
+            <div>
+                <label for="my-file">Select File:</label>
+                <input type="file" id="my-file" name="my_file" accept="image/jpeg,.pdf,.doc,.docx" multiple>
+            </div>
+
+            <div>
+                <input type="submit" value="Send">
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>
