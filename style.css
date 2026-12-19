@@ -1,0 +1,47 @@
+p {
+    color: darkred;
+}
+
+#text {
+    color: blue;
+}
+
+.caption {
+    color: green;
+}
+
+h1,
+h2 {
+    color: chocolate;
+    font-size: 30px;
+}
+
+span.caption {
+    color: brown;
+}
+
+/* * {
+  background-color: black;
+} */
+
+main div.caption {
+    border: 1px solid red;
+}
+
+main div {
+    border: 1px solid blue;
+}
+
+h2+p {
+    color: greenyellow;
+}
+
+h2~p {
+    color: blueviolet;
+}
+
+.bio {
+    border-width: 5px;
+    border-style: dotted;
+    border-color: cornflowerblue;
+}
